@@ -1,0 +1,19 @@
+# secrets / runtime data
+.env
+data/
+*.pdf
+captcha*.png
+.chromium_installed
+
+pwlibs/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# tooling
+.idea/
+.vscode/
+.DS_Store
